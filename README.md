@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Ankit Kumar Singh 👋</h1>
 <h3 align="center">Building smart, useful software with Python, Java & AI 🚀</h3>
 
@@ -64,6 +63,14 @@
 
 ---
 
+## 🌆 3D Contribution Graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+</p>
+
+---
+
 ## 🤝 Connect With Me
 
 <p align="left">
@@ -81,34 +88,3 @@
 ---
 
 <p align="center">⭐ If you like my work, consider giving a star! ⭐</p>
-
-name: GitHub-Profile-3D-Contrib
-
-on:
-  schedule:
-    - cron: "0 18 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    name: Generate 3D profile
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Commit and push
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A .
-          git commit -m "Update 3D contrib" || exit 0
-          git push
-
