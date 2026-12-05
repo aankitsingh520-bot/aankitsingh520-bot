@@ -66,3 +66,12 @@
 
 
 </p>
+---
+<h2 align="center">🐍 My GitHub Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aankitsingh520-bot/aankitsingh520-bot/output/github-snake-dark.svg"
+       alt="GitHub Contribution Snake Animation"
+       width="100%" />
+</p>
+---
